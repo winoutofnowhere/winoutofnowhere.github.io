@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="shankytyagi.github.io" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://shankytyagi.github.io; base-uri 'self'; form-action 'self'; object-src 'none';"
+  />
+  <link rel="canonical" href="https://shankytyagi.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <title>SkyLedger Commercial — Flights, Comparisons, OPPO, Acer &amp; Dell</title>
+  <style>
+    :root {
+      --bg-top: #f8fafc;
+      --bg-mid: #eef4fb;
+      --surface: #ffffff;
+      --surface-tint: #f1f6fc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --navy: #0c2d57;
+      --sky: #0369a1;
+      --line: #cbd5e1;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 90% 4%, rgba(2, 132, 199, 0.14), transparent 36%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 55%, #e6eef8 100%);
+      line-height: 1.6;
+    }
+
+    .ribbon { overflow: hidden; background: var(--navy); color: #e2e8f0; font-size: 0.84rem; }
+    .ribbon__track {
+      display: flex;
+      gap: 2.5rem;
+      width: max-content;
+      padding: 9px 0;
+      animation: glide 30s linear infinite;
+    }
+
+    @keyframes glide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+    header.hero { padding: 44px 0 24px; }
+
+    .tag {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(2, 132, 199, 0.12);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+      line-height: 1.08;
+      margin: 14px 0 12px;
+      color: var(--navy);
+    }
+
+    .subtitle { max-width: 780px; color: var(--muted); margin: 0 0 20px; }
+
+    .banner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-radius: var(--radius);
+      background: linear-gradient(110deg, #ffffff 0%, #e0f2fe 100%);
+      border: 1px solid #bae6fd;
+    }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
+    .tab-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+
+    section.block { margin-top: 38px; }
+
+    section.block h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.65rem;
+      margin: 0 0 16px;
+      color: var(--navy);
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 6px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .card h3 { margin: 0 0 6px; color: var(--navy); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--sky);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .btn--off { background: var(--surface-tint); color: var(--muted); }
+
+    .table-box {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+    th { background: var(--surface-tint); color: var(--navy); }
+
+    footer {
+      margin-top: 48px;
+      padding: 24px 0 42px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ribbon__track { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon__track">
+      <span>shankytyagi.github.io &middot; Flights, OTAs &amp; Hardware</span>
+      <span>OPPO &middot; Acer &middot; Dell Direct Links</span>
+      <span>DOH &middot; AUH &middot; KUL &middot; DEL &middot; BOM</span>
+      <span>shankytyagi.github.io &middot; Flights, OTAs &amp; Hardware</span>
+      <span>OPPO &middot; Acer &middot; Dell Direct Links</span>
+      <span>DOH &middot; AUH &middot; KUL &middot; DEL &middot; BOM</span>
+    </div>
+  </div>
+
+  <header class="hero container">
+    <span class="tag">shankytyagi.github.io</span>
+    <h1>SkyLedger Commercial: Flights, Services &amp; Hardware</h1>
+    <p class="subtitle">
+      Directory for airlines, OTAs, flight services, comparisons, and OPPO, Acer &amp; Dell devices.
+    </p>
+    <div class="banner">
+      <div><strong>Unified Comparison &amp; Hardware Desk</strong> &mdash; All booking and device links in one place.</div>
+      <a class="btn" href="#comparison">Jump to Comparison</a>
+    </div>
+    <div class="tabs" role="group" aria-label="Categories">
+      <button class="tab-btn active" type="button" data-cat="all">All</button>
+      <button class="tab-btn" type="button" data-cat="airlines">Airlines</button>
+      <button class="tab-btn" type="button" data-cat="otas">OTAs &amp; Stays</button>
+      <button class="tab-btn" type="button" data-cat="services">Flight Services</button>
+      <button class="tab-btn" type="button" data-cat="tech">OPPO, Acer &amp; Dell</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="block" data-cat="airlines">
+      <h2>Airlines</h2>
+      <div class="cards">
+        <article class="card"><div><h3>Qatar Airways</h3><p>Long-haul hub connectivity via Doha.</p></div><a class="btn" href="https://bitli.in/l7R2e6P" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Qatar Airways</a></article>
+        <article class="card"><div><h3>Etihad Airways</h3><p>Abu Dhabi international network and stopovers.</p></div><a class="btn" href="https://bitli.in/eL9wxYb" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Etihad</a></article>
+        <article class="card"><div><h3>Malaysia Airlines</h3><p>ASEAN and long-haul routes via Kuala Lumpur.</p></div><a class="btn" href="https://bitli.in/nRxbFFg" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Malaysia Airlines</a></article>
+        <article class="card"><div><h3>Air India</h3><p>Domestic India coverage and nonstop international corridors.</p></div><a class="btn" href="https://bitli.in/XSya0EA" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Air India</a></article>
+        <article class="card"><div><h3>Akasa Air</h3><p>High-frequency domestic and short-haul flights.</p></div><a class="btn" href="https://bitli.in/b8ao4Vu" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Akasa Air</a></article>
+      </div>
+    </section>
+
+    <section class="block" data-cat="otas">
+      <h2>OTAs &amp; Stays</h2>
+      <div class="cards">
+        <article class="card"><div><h3>MakeMyTrip</h3><p>Flights, rail, stays, and India packages.</p></div><a class="btn" href="https://bitli.in/HUe1t6e" target="_blank" rel="nofollow sponsored noopener noreferrer">Open MakeMyTrip</a></article>
+        <article class="card"><div><h3>Trip.com</h3><p>Global flights, hotels, and rail ticketing.</p></div><a class="btn" href="https://bitli.in/dU0aziF" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Trip.com</a></article>
+        <article class="card"><div><h3>Cleartrip</h3><p>Fare calendars and itinerary management.</p></div><a class="btn" href="https://bitli.in/eCZ2045" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Cleartrip</a></article>
+        <article class="card"><div><h3>Skyscanner</h3><p>Metasearch across agencies and flexible dates.</p></div><a class="btn" href="https://bitli.in/baavmvP" target="_blank" rel="nofollow sponsored noopener noreferrer">Compare on Skyscanner</a></article>
+        <article class="card"><div><h3>Goibibo</h3><p>Domestic flights, stays, and seasonal offers.</p></div><a class="btn" href="https://bitli.in/rLkna9W" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Goibibo</a></article>
+        <article class="card"><div><h3>Booking.com</h3><p>Hotels, apartments, and flexible stays.</p></div><a class="btn" href="https://bitli.in/t9u5IIb" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Booking.com</a></article>
+        <article class="card"><div><h3>Expedia</h3><p>Bundled flight, hotel, and car-hire packages.</p></div><a class="btn" href="https://bitli.in/2RO2zhT" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Expedia</a></article>
+      </div>
+    </section>
+
+    <section class="block" data-cat="services">
+      <h2>Flight Services</h2>
+      <div class="cards">
+        <article class="card"><div><h3>Klook</h3><p>Airport rail passes, transfers, and attraction tickets.</p></div><a class="btn" href="https://klook.tpx.lu/Rq4x4JgX" target="_blank" rel="nofollow sponsored noopener noreferrer">Explore Klook</a></article>
+        <article class="card"><div><h3>Welcome Pickups</h3><p>Delay-tracked airport rides and meet-and-greet.</p></div><a class="btn" href="https://tpx.lu/I51nGPYE" target="_blank" rel="nofollow sponsored noopener noreferrer">Book Welcome Pickups</a></article>
+        <article class="card"><div><h3>Drimsim</h3><p>App-managed multi-country travel eSIM and data.</p></div><a class="btn" href="https://drimsim.tpx.lu/QKYIB9dB" target="_blank" rel="nofollow sponsored noopener noreferrer">Get Drimsim</a></article>
+        <article class="card"><div><h3>EconomyBookings</h3><p>Airport car-rental comparison.</p></div><span class="btn btn--off">Link coming soon</span></article>
+        <article class="card"><div><h3>Wise (FX &amp; Transfers)</h3><p>Multi-currency transfers and international balances.</p></div><a class="btn" href="https://wise.com/gb/blog/become-a-wise-partner" target="_blank" rel="nofollow sponsored noopener noreferrer">Wise Partner Info</a></article>
+      </div>
+    </section>
+
+    <section class="block" data-cat="tech">
+      <h2>OPPO, Acer &amp; Dell</h2>
+      <div class="cards">
+        <article class="card"><div><h3>OPPO</h3><p>Android smartphones with fast-charging ecosystems.</p></div><a class="btn" href="https://bitli.in/Gr3d2r6" target="_blank" rel="nofollow sponsored noopener noreferrer">Shop OPPO</a></article>
+        <article class="card"><div><h3>Acer</h3><p>Everyday notebooks, ultrabooks, and gaming tiers.</p></div><a class="btn" href="https://bitli.in/KwyGIDr" target="_blank" rel="nofollow sponsored noopener noreferrer">Shop Acer</a></article>
+        <article class="card"><div><h3>Dell</h3><p>Business laptops, workstations, and support plans.</p></div><a class="btn" href="https://bitli.in/ub4JwWu" target="_blank" rel="nofollow sponsored noopener noreferrer">Shop Dell</a></article>
+      </div>
+    </section>
+
+    <section class="block" id="comparison">
+      <h2>All-in-One Comparison</h2>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr><th>Category</th><th>Options</th><th>Strength</th><th>Best For</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Airlines</td><td>Qatar Airways, Etihad, Malaysia Airlines, Air India, Akasa Air</td><td>Hub links &amp; fare tiers</td><td>Direct &amp; long-haul travel</td></tr>
+            <tr><td>OTAs &amp; Stays</td><td>MakeMyTrip, Trip.com, Cleartrip, Skyscanner, Goibibo, Booking.com, Expedia</td><td>Cross-agency search &amp; bundles</td><td>Price &amp; stay comparison</td></tr>
+            <tr><td>Flight Services</td><td>Klook, Welcome Pickups, Drimsim, EconomyBookings, Wise</td><td>Transfers, eSIM, rentals &amp; FX</td><td>Arrival &amp; currency logistics</td></tr>
+            <tr><td>Hardware</td><td>OPPO, Acer, Dell</td><td>Mobile capture, portability &amp; work PCs</td><td>On-the-road setups</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>Some links are affiliate links. We may earn a commission at no extra cost to you.</span>
+    <a href="https://shankytyagi.github.io/" rel="noopener noreferrer">https://shankytyagi.github.io/</a>
+  </footer>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll(".tab-btn");
+      const blocks = document.querySelectorAll("main section.block[data-cat]");
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const cat = btn.dataset.cat;
+          tabs.forEach((b) => b.classList.toggle("active", b === btn));
+          blocks.forEach((sec) => { sec.hidden = cat !== "all" && sec.dataset.cat !== cat; });
+        });
+      });
+
+      document.querySelectorAll("a[href]").forEach((link) => {
+        const raw = link.getAttribute("href") || "";
+        if (raw.startsWith("#")) return;
+        try {
+          const parsed = new URL(raw, window.location.href);
+          if (parsed.protocol !== "https:") { link.removeAttribute("href"); return; }
+          if (parsed.origin !== window.location.origin) {
+            const rel = new Set((link.getAttribute("rel") || "").split(/\s+/).filter(Boolean));
+            rel.add("noopener");
+            rel.add("noreferrer");
+            link.setAttribute("rel", Array.from(rel).join(" "));
+          }
+        } catch (_e) {
+          link.removeAttribute("href");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
